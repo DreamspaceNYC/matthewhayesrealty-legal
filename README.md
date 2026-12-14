@@ -1,2 +1,2 @@
 # matthewhayesrealty-legal
-Privacy Policy and Terms of Service for Matthew Hayes Realty
+Isralex Privacy Policy and Isralex Terms of Service (Isralex TikTok integration, operated by Matthew Hayes Realty). Canonical host: tools.matthewhayesrealty.com
